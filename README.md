@@ -6,3 +6,5 @@ Hardware: Basys 3 FPGA
 Authors:
 Co-authored-by: Hari Senthil <hsenthilkuma@binghamton.edu>
 Co-authored-by: Khoa Vo <kvo2@binghamton.edu>
+
+#2
